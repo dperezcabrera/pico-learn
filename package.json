@@ -12,14 +12,14 @@
     "react-dom": "^19.3.1",
     "react": "^19.2.0",
     "@codemirror/lang-python": "^6.2.1",
-    "@uiw/react-codemirror": "^4.25.12",
+    "@uiw/react-codemirror": "^4.25.13",
     "@uiw/codemirror-theme-github": "^4.25.12",
     "reactflow": "11"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@vitejs/plugin-react": "^6.3.0",
     "typescript": "~7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   }
 }
